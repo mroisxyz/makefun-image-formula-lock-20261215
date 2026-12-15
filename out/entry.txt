@@ -1,0 +1,6 @@
+FACE LOCK (Ila Moreau): oval face, wide cheekbones, deep-set grey eyes one eye-width apart, straight low brows, low-bridge nose, round tip, full top lip, thin bottom lip, olive skin, visible pores, low hairline, black hair parted left.
+STYLE LOCK: matte gouache on cold-press paper, three hues only (bone, rust, slate), fine grain, no gloss or glow.
+LIGHT LOCK: warm key 45 degrees camera-left, cool rim behind right shoulder, 4:1 contrast, 4300K, soft-edged shadows.
+SCENES: S1 tiled pool hall at dusk; S2 rainy tram stop; S3 crowded library, still lit like the pool hall.
+TEMPLATE: "{character|Ila Moreau}, {face lock}, {pose|hands clasped}, in {scene|pool hall}, wearing {wardrobe|rust linen coat}, {camera|85mm waist-up}, {expression|level stare}. Style: {style lock}. Light: {light lock}."
+CHECKLIST: eyes one eye-width apart and same shape? brows level? hairline height? key from left, rim right? exactly three hues? grain, not plastic skin? five fingers? Any no: rerender.
